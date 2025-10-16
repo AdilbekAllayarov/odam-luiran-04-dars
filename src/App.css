@@ -1,38 +1,117 @@
-.App {
+header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  line-height: 16px;
+  align-items: center;
+  box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.081);
+  height: 75px;
+}
+.header-right {
+  width: 62%;
+  align-items: center;
+
+}
+
+header img {
+  height: 30px;
+  width: 80px;
+}
+.header-right{
+  display: flex;
+  justify-content: space-evenly;
+}
+.header-right ul{
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  list-style: none;
+  line-height: 16px;
+  align-items: center;
+
+}
+.header-right ul li button {
+  background-color: black;
+  color: white;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+}
+.header-right ul li button:hover {
+  background-color: rgb(58, 58, 239);
+}
+
+.icon-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.icon-box p {
+  font-size: 26px ;
+  color: rgba(0, 0, 0, 0.59);
+}
+
+.main-text {
+  display: block;
+  text-align: center;
+  margin-top: 50px;
+  margin-right: 32px;
+}
+.main-text ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  color: rgba(69, 60, 60, 0.728);
+
+}
+.main-text h1 {
+  text-align: center;
+  padding-left: 34px;
+  margin-bottom: 0px;
+  font-family: "Parisienne", cursive;
+  color: rgba(69, 60, 60, 0.728);
+}
+
+h2 {
+  text-align: center;
+  font-weight: 400;
+  margin-top: 80px;
+  color: rgb(69, 60, 60);
+
+}
+
+footer p{ 
+  text-align: center;
+  color: rgb(189, 189, 189);
+  font-size: 14px;
+}
+footer div {
+  display: block;
   text-align: center;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+footer div img {
+  height: 16px;
+  width: 16px;
+  margin-left: 6px;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+.gallery {
+  display: block;
+  text-align: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  column-count: 2;
+  padding: 0px 300px ;
+}
+.img1 {
+  height: 500px;
+  margin: 20px;
+  width: 500px;
+
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.img2 {
+  height: 700px;
+  margin: 20px;
+  width: 500px;
 }
